@@ -3,7 +3,7 @@ import dotenv from 'dotenv';
 
 dotenv.config();
 
-// Reads a required variable and stops the app early with a clear message if it is absent.
+
 function requireVariable(name: string): string {
   const value = process.env[name];
 

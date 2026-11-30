@@ -14,13 +14,12 @@ Architecture: `route → controller → service → repository → PostgreSQL`. 
 
 ## Live deployment
 
-`[Live Link](https://eventhive-api-pi.vercel.app/)`
+([Live Link](https://eventhive-api-pi.vercel.app/))
 
 ## Interview video
 
-`TODO: add your video link`
+([video link](https://drive.google.com/file/d/1A89S-R8TVu5Y7qi1BWwvv4mos96CTfuA/view?usp=sharing))
 
-The two interview questions and the recording/link are the student's own work.
 
 ## Setup
 

@@ -28,7 +28,6 @@ export interface BookingSummaryRow {
   created_at: Date;
 }
 
-.
 export async function reserveSeats(eventId: number, tickets: number, client: Queryable = pool): Promise<boolean> {
   const result = await client.query<{ id: number }>(
     `UPDATE events

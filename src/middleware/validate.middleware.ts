@@ -10,7 +10,6 @@ function formatIssues(error: ZodError): FieldError[] {
     message: issue.message,
   }));
 }
-.
 export function validateBody<T>(schema: ZodType<T>): RequestHandler {
   return (req, _res, next) => {
     const result = schema.safeParse(req.body);

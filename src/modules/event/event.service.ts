@@ -47,7 +47,6 @@ export async function getEventById(id: number): Promise<EventDetail> {
 
 export async function updateEvent(id: number, input: UpdateEventInput, user: CurrentUser): Promise<eventRepository.EventRow> {
   return withTransaction(async (client) => {
-    // Locking the row stops two updates from using the same seat count.
     const event = await eventRepository.findEventById(id, client, true);
 
     if (!event) {

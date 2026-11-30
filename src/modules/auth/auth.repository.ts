@@ -19,7 +19,6 @@ export interface NewUser {
   password: string;
   role: 'attendee' | 'organizer';
 }
-.
 export async function findUserByEmail(email: string, client: Queryable = pool): Promise<UserRow | null> {
   const result = await client.query<UserRow>(
     'SELECT id, name, email, password, role, created_at, updated_at FROM users WHERE email = $1',

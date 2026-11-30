@@ -5,7 +5,7 @@
 - **Runtime:** Node.js LTS (22.x or 24.x)
 - **Language:** TypeScript with `strict: true`
 - **Framework:** Express 5.x
-- **Database:** PostgreSQL through the native `pg` `Pool` (no ORM), with parameterized SQL only
+- **Database:** Neon PostgreSQL through the native `pg` `Pool` (no ORM), with parameterized SQL only
 - **Validation:** Zod + a small custom middleware
 - **Auth:** bcrypt (10 rounds) and `jsonwebtoken`
 - **Config:** `dotenv`
@@ -14,7 +14,7 @@ Architecture: `route → controller → service → repository → PostgreSQL`. 
 
 ## Live deployment
 
-`TODO: add after deploy`
+`[Live Link](https://eventhive-api-pi.vercel.app/)`
 
 ## Interview video
 
